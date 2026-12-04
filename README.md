@@ -4,6 +4,8 @@ A real-time messaging app built with React, Firebase, and Tailwind CSS —
 Google/email auth, live multi-room chat, presence, typing indicators,
 image sharing, emoji picker, and dark mode.
 
+https://flutter-messenger-vert.vercel.app/
+
 ## Features
 
 * Google & email/password sign-in (Firebase Auth)
